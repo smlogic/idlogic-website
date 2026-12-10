@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import AnalyticsConsent from '../components/AnalyticsConsent.astro';
 import { BRAND_NAME } from '../config';
 
 interface Props {
@@ -47,5 +48,6 @@ const enUrl = Astro.site ? new URL(`${base}en/${path}`, Astro.site) : undefined;
   </head>
   <body>
     <slot />
+    <AnalyticsConsent lang={lang} />
   </body>
 </html>
