@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import AnalyticsConsent from '../components/AnalyticsConsent.astro';
+import WhatsAppContact from '../components/WhatsAppContact.astro';
 import { BRAND_NAME } from '../config';
 
 interface Props {
@@ -49,5 +50,6 @@ const enUrl = Astro.site ? new URL(`${base}en/${path}`, Astro.site) : undefined;
   <body>
     <slot />
     <AnalyticsConsent lang={lang} />
+    <WhatsAppContact lang={lang} />
   </body>
 </html>
